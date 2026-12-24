@@ -42,6 +42,7 @@
     "wrangler": "^4.149.0"
   },
   "overrides": {
+    "domutils": "^4.1.0",
     "ws": "^8.23.1"
   }
 }
